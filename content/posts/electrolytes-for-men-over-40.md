@@ -5,6 +5,9 @@ lastmod: 2026-11-27T07:00:00+08:00
 draft: false
 tags: ["electrolytes", "hydration", "over 40", "sodium", "potassium", "magnesium", "aging", "nutrition", "mens health"]
 description: "Electrolyte advice for men over 40 usually says drink when thirsty. That is the one instruction that stops working with age. What actually changes, and what to do about it."
+cover:
+  image: "cover-electrolytes-for-men-over-40.png"
+  alt: "A sweating glass of water in hard window light beside coarse salt crystals on dark wood"
 ---
 
 Most electrolyte advice is written for a 25-year-old athlete and then handed to a 45-year-old desk worker. It says: drink when you are thirsty, and add electrolytes if you sweat a lot. For the second person, that advice fails — not because it is wrong, but because the signal it depends on has degraded.
