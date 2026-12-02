@@ -32,7 +32,7 @@ That's why the signature is so recognizable:
 - Motivation evaporates — you *want* to train and feel flat simultaneously
 - Numbers stall despite consistent effort
 
-⚠️ **One important caveat before you take this further:** the gym's version of this story — *"heavy lifting fries your CNS"* — is mechanically overstated. Most of the fatigue you feel after a hard session is **peripheral (muscle)**, and it's driven by **volume and duration**, not a drained central battery. If you want the evidence on that specific claim, it's here: [does heavy lifting actually fry your CNS?](/posts/does-heavy-lifting-fry-your-cns/) This page is the framework; that one is the myth put on trial.
+⚠️ **One important caveat before you take this further:** the gym's version of this story — *"heavy lifting fries your CNS"* — is mechanically overstated. Most of the fatigue you feel after a hard session is **peripheral (muscle)**, and it's driven by **volume and duration**, not a drained central battery. If you want the evidence on that specific claim, it's here: [does heavy lifting actually fry your CNS?](/posts/does-heavy-lifting-fry-your-cns/) This page is the framework; that one is the myth put on trial. And once you accept that framework, the practical question becomes *which* of the several causes you are actually dealing with — [here is the order to check them in](/posts/how-to-tell-cns-fatigue-from-ordinary-tiredness/).
 
 That last one is the trap. When strength stalls, the reflex is to train *harder* — more sets, more intensity, less rest. But if the stall is central nervous system fatigue, harder training is the one move that makes it *worse*, not better.
 

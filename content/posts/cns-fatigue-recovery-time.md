@@ -105,7 +105,7 @@ The useful part. If recovery takes up to 72 hours and it's mostly muscular, then
 
 **3. Feed the actual bottleneck.** Peripheral fatigue is glycogen, metabolites, and contractile damage. That's protein, carbohydrate, sleep, and time — [which the recovery post covers in detail](/posts/sleep-and-recovery/). Nervous-system dread has no nutritional fix because that isn't what broke.
 
-**4. Watch for the pattern the folklore misses.** If your numbers stall for *days* after a hard session, query whether it's the muscle and not the mind. That's the trap in [the "fry your CNS" framing](/posts/does-heavy-lifting-fry-your-cns/) — it makes you stop training a system that was never the limiter.
+**4. Watch for the pattern the folklore misses.** If your numbers stall for *days* after a hard session, query whether it's the muscle and not the mind. That's the trap in [the "fry your CNS" framing](/posts/does-heavy-lifting-fry-your-cns/) — it makes you stop training a system that was never the limiter. And if you are not sure which of the two you are dealing with in the first place, [there is a diagnostic order you can work through](/posts/how-to-tell-cns-fatigue-from-ordinary-tiredness/) before you change anything.
 
 **5. Use the deload reflex correctly.** The reason [a deload week works](/posts/deload-the-recovery-week-you-keep-skipping/) is that it clears accumulated peripheral fatigue. It is not a nervous-system reboot. Knowing which one it is tells you how much deload is enough.
 

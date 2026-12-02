@@ -296,4 +296,21 @@ PROMPTS = {
         "illustrative, subtle film grain, 16:9 composition, calm and still, no people, "
         "no text, no watermark"
     ),
+    # Diagnostic-vs-assumption post. The subject is SEPARATING ONE CAUSE FROM ANOTHER
+    # among several that feel identical. Two identical-looking vessels, one empty:
+    # the reader cannot tell which by looking, which is the whole point. No gauge,
+    # no dial, no readout — DashScope renders numerals onto instrument faces.
+    "how-to-tell-cns-fatigue-from-ordinary-tiredness": (
+        "Cinematic still life on a worn dark slate table: two identical unglazed "
+        "ceramic cups side by side, one holding dark coffee and the other visibly "
+        "empty with only a faint stain at the bottom, a scatter of loose coffee beans "
+        "between them, and a small unmarked brass spoon resting flat in the foreground. "
+        "The two cups are the same shape and the same colour — only the contents differ. "
+        "Warm amber lamplight rakes in from the upper left at a low angle, long soft "
+        "shadows, glowing dust motes suspended in the beam, deep charcoal background "
+        "falling away to black, shallow depth of field, photorealistic-illustrative, "
+        "subtle film grain, 16:9 composition, quiet and diagnostic, no people, no hands, "
+        "no text, no lettering, no numerals, no printed words anywhere in the frame, "
+        "no labels, no logos, no watermark"
+    ),
 }
