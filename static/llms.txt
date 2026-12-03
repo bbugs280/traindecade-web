@@ -2,7 +2,7 @@
 
 > Train Decade is a fitness and health resource for men in their 30s, 40s, and 50s. Evidence-based training, nutrition, and body recomposition — focused on the long game (years, not weeks), with clear sourcing and bilingual English/Chinese content.
 
-## English posts (46)
+## English posts (47)
 - [After the Deload: Why the Rebound Isn't Automatic](https://traindecade.com/posts/after-the-deload-rebound/): You took the deload week. Now what? The rebound most lifters expect isn't automatic — the research says it depends on how you come back. Here's the evidence.
 - [Balance: The Skill You Regret Not Training](https://traindecade.com/posts/balance-the-skill-you-regret-not-training/): Balance peaks in your 20s, then quietly declines — and by the time you notice, the fall risk is real. Here's how to test and train it before you need to.
 - [Best Protein Powder: Why the Ranking Keeps Changing](https://traindecade.com/posts/best-protein-powder-comparison/): Compare whey, soy, casein and pea and you get a different winner depending on how long you measure. The evidence, and the one number that decides it.
@@ -26,6 +26,7 @@
 - [How to Lose Fat Without Losing Muscle](https://traindecade.com/posts/how-to-lose-fat-without-losing-muscle/): Most weight loss burns muscle along with fat. Here's the research on why — and the two things that decide which one your body actually spends.
 - [How to Set a Fitness Goal That Actually Lasts](https://traindecade.com/posts/how-to-set-a-fitness-goal/): Most fitness goals fail before you hit the gym — they're outcomes you can't control, or too vague to steer by. Here's how to set one that lasts.
 - [How to Start Training at 40+ (The Beginner's Guide)](https://traindecade.com/posts/how-to-start-training-over-40/): Your first thirty days of training, mapped week by week. No six-week transformations — just the exact starting point for men over 40 who've never lifted.
+- [Is It CNS Fatigue or Are You Just Tired? A Test You Can Actually Run](https://traindecade.com/posts/how-to-tell-cns-fatigue-from-ordinary-tiredness/): Almost everything you feel after a hard session is not your nervous system. Before you deload for a week, here is how to work out which system is actually the limiter.
 - [Your Knees Aren't the Problem: The Joint-Friendly Way to Lift After 40](https://traindecade.com/posts/joint-friendly-strength-training/): "My knees can't lift anymore" gets the story backwards. Load isn't what wrecks a joint — weak muscle is. Here's how to lift through joint pain.
 - [Muscle Is Metabolic Armor, Not Vanity](https://traindecade.com/posts/muscle-is-metabolic-armor-not-vanity/): Muscle isn't a mirror asset — it's a metabolic organ that disposes of glucose and predicts how long you'll stay independent. Here's the evidence.
 - [Muscle Power: The Longevity Number Your Strength Test Misses](https://traindecade.com/posts/muscle-power-the-longevity-number-your-strength-test-misses/): Muscle power — force times speed — predicts early death far better than raw strength, yet almost nobody trains it. Here's why it fades and how to build it.
@@ -50,7 +51,7 @@
 - [CNS Fatigue: The Symptoms Most Lifters Blame on Their Muscles](https://traindecade.com/posts/your-nervous-system-is-fried/): What CNS fatigue actually is, the symptoms that separate it from ordinary soreness, how long recovery really takes, and when HRV says back off.
 - [Zone 2 and VO2max: The Longevity Engine Most Lifters Never Build](https://traindecade.com/posts/zone2-vo2max-longevity-engine/): Every decade-scale lifter over-indexes strength and under-builds their aerobic engine. Here's how to add zone 2 and VO2max without losing the barbell.
 
-## 中文文章 (46)
+## 中文文章 (47)
 - [減量週之後：為什麼回彈不會自動發生](https://traindecade.com/zh/posts/after-the-deload-rebound/)：你做完減量週了，然後呢？多數人期待的回彈不會自動發生——研究指出，關鍵在於你怎麼回到訓練。這裡把證據攤開來看。
 - [平衡力：你後悔沒早練的一項能力](https://traindecade.com/zh/posts/balance-the-skill-you-regret-not-training/)：平衡力在二十多歲時到達巔峰，之後悄悄衰退——等你察覺時，跌倒風險已經真實存在。這篇文章教你如何自測、為何它比你想像的更重要，以及在需要之前就開始訓練。
 - [乳清、大豆、酪蛋白、豌豆蛋白：為什麼「最好的蛋白粉」排名一直在變？](https://traindecade.com/zh/posts/best-protein-powder-comparison/)：把所有蛋白粉比一比，贏家取決於你「測量多久」。這是相關證據，以及真正決定一切的那個數字。
@@ -74,6 +75,7 @@
 - [如何減脂不減肌](https://traindecade.com/zh/posts/how-to-lose-fat-without-losing-muscle/)：大多數減重會連肌肉一起燒掉。研究說明了原因——以及決定你身體到底消耗掉哪一個的兩件事。
 - [如何設定一個真正持久的健身目標](https://traindecade.com/zh/posts/how-to-set-a-fitness-goal/)：多數健身目標在走進健身房之前就注定失敗——它們是你無法控制的結果，或模糊到沒法據以行動。學會設定一個能熬過低潮的目標。
 - [40 歲後開始訓練（新手入門指南）](https://traindecade.com/zh/posts/how-to-start-training-over-40/)：你的頭三十天訓練，逐週拆解。沒有六週變身、沒有愛面子的大重量——只有給從沒練過、或幾十年沒碰過重量的 40 歲以上男人，一份精確的起跑點。
+- [是中樞神經疲勞，還是你只是累？一套你真的做得到的判斷方法](https://traindecade.com/zh/posts/how-to-tell-cns-fatigue-from-ordinary-tiredness/)：一次硬課之後你感覺到的幾乎都不是神經系統的問題。在決定減量一週之前，先搞清楚到底是哪個系統在限制你。
 - [膝蓋不是問題：四十歲以後的護關節重訓方式](https://traindecade.com/zh/posts/joint-friendly-strength-training/)：「膝蓋已經不能重訓了」把故事講反了。真正磨損關節的不是負重，而是無力的肌肉。這是有關如何在關節痛中持續訓練、並變得更強壯的證據。
 - [肌肉是新陳代謝的盔甲，不是虛榮](https://traindecade.com/zh/posts/muscle-is-metabolic-armor-not-vanity/)：肌肉不是照鏡子用的資產，而是一個代謝器官——負責處理血糖、抵禦疾病、預測你還能獨立多久。這裡有證據，以及你該怎麼做。
 - [爆發力：你肌力測驗看不見的壽命密碼](https://traindecade.com/zh/posts/muscle-power-the-longevity-number-your-strength-test-misses/)：爆發力——力量乘以速度——預測早逝風險的能力遠勝於純粹的肌力，但幾乎沒有人訓練它。從作戰持久力估算的角度看，它測量的是什麼、為什麼它最先流失，以及該如何練回來。
