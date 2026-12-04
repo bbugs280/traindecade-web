@@ -2,7 +2,7 @@
 
 > Train Decade is a fitness and health resource for men in their 30s, 40s, and 50s. Evidence-based training, nutrition, and body recomposition — focused on the long game (years, not weeks), with clear sourcing and bilingual English/Chinese content.
 
-## English posts (47)
+## English posts (48)
 - [After the Deload: Why the Rebound Isn't Automatic](https://traindecade.com/posts/after-the-deload-rebound/): You took the deload week. Now what? The rebound most lifters expect isn't automatic — the research says it depends on how you come back. Here's the evidence.
 - [Balance: The Skill You Regret Not Training](https://traindecade.com/posts/balance-the-skill-you-regret-not-training/): Balance peaks in your 20s, then quietly declines — and by the time you notice, the fall risk is real. Here's how to test and train it before you need to.
 - [Best Protein Powder: Why the Ranking Keeps Changing](https://traindecade.com/posts/best-protein-powder-comparison/): Compare whey, soy, casein and pea and you get a different winner depending on how long you measure. The evidence, and the one number that decides it.
@@ -49,9 +49,10 @@
 - [Hyrox Worked — For a Reason Nobody Mentions: The Deadline](https://traindecade.com/posts/will-hyrox-help-you-reach-your-goal/): Hyrox isn't a training program — it's a deadline and a measurable milestone. Here's how to use it for your real goal, and the trap to avoid.
 - [You Can't Beat the Science: Track What You Eat](https://traindecade.com/posts/you-cant-beat-the-science-track-what-you-eat/): Fat loss runs on settled thermodynamics — you can't out-train a bad diet. Why tracking what you actually eat beats guessing, and stops feeling like work.
 - [CNS Fatigue: The Symptoms Most Lifters Blame on Their Muscles](https://traindecade.com/posts/your-nervous-system-is-fried/): What CNS fatigue actually is, the symptoms that separate it from ordinary soreness, how long recovery really takes, and when HRV says back off.
+- [CNS Fatigue: The Four Posts That Stop You Training the Wrong System](https://traindecade.com/posts/zh-cns-fatigue-hub/): The mechanism, the symptoms, the recovery timeline, and how to tell it apart from ordinary tiredness — four finished posts arranged into an order you can actually use.
 - [Zone 2 and VO2max: The Longevity Engine Most Lifters Never Build](https://traindecade.com/posts/zone2-vo2max-longevity-engine/): Every decade-scale lifter over-indexes strength and under-builds their aerobic engine. Here's how to add zone 2 and VO2max without losing the barbell.
 
-## 中文文章 (47)
+## 中文文章 (48)
 - [減量週之後：為什麼回彈不會自動發生](https://traindecade.com/zh/posts/after-the-deload-rebound/)：你做完減量週了，然後呢？多數人期待的回彈不會自動發生——研究指出，關鍵在於你怎麼回到訓練。這裡把證據攤開來看。
 - [平衡力：你後悔沒早練的一項能力](https://traindecade.com/zh/posts/balance-the-skill-you-regret-not-training/)：平衡力在二十多歲時到達巔峰，之後悄悄衰退——等你察覺時，跌倒風險已經真實存在。這篇文章教你如何自測、為何它比你想像的更重要，以及在需要之前就開始訓練。
 - [乳清、大豆、酪蛋白、豌豆蛋白：為什麼「最好的蛋白粉」排名一直在變？](https://traindecade.com/zh/posts/best-protein-powder-comparison/)：把所有蛋白粉比一比，贏家取決於你「測量多久」。這是相關證據，以及真正決定一切的那個數字。
@@ -98,6 +99,7 @@
 - [Hyrox 能幫你達成目標嗎？](https://traindecade.com/zh/posts/will-hyrox-help-you-reach-your-goal/)：Hyrox 不是一套訓練計劃——它是一個目標、一個期限、一個可量度的里程碑。學會把它當成通往真正目標的工具，以及在比賽開始像是終點時要避開的陷阱。
 - [你贏不了科學：量好你吃了什麼](https://traindecade.com/zh/posts/you-cant-beat-the-science-track-what-you-eat/)：減脂受熱力學定律支配——你無法靠訓練贏過糟糕的飲食。你唯一能控制的是真正吃進去的東西，唯一知道的方法是量度它。
 - [中樞神經疲勞是什麼？有哪些症狀、恢復要多久，HRV 又怎麼看穿它？](https://traindecade.com/zh/posts/your-nervous-system-is-fried/)：中樞神經疲勞到底是什麼？有哪些症狀、和一般的痠痛怎麼分、恢復到底要多久，以及 HRV 怎麼把它照出來。
+- [中樞神經疲勞：四篇已經寫完的東西，先看這一頁](https://traindecade.com/zh/posts/zh-cns-fatigue-hub/)：中樞神經疲勞的機制、症狀、恢復時間、以及怎麼跟一般疲累分開——四篇寫完的文章，用一頁整理成可以照著用的順序。
 - [Zone 2 與 VO2max：多數舉鐵人從未打造過的長壽引擎](https://traindecade.com/zh/posts/zone2-vo2max-longevity-engine/)：每個十年尺度的舉鐵人都過度偏重肌力、卻沒打下有氧引擎。證據怎麼看 Zone 2、VO2max 和壽命——以及如何在不必放棄槓鈴的前提下把它加進來。
 
 ## About

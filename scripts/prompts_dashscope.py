@@ -313,4 +313,24 @@ PROMPTS = {
         "no text, no lettering, no numerals, no printed words anywhere in the frame, "
         "no labels, no logos, no watermark"
     ),
+
+    "zh-cns-fatigue-hub": (
+        "Four plain off-white library index cards laid flat on a worn dark wooden "
+        "desk, arranged in a neat row left to right, evenly spaced, each card very "
+        "slightly overlapping the next. The cards are clean and undamaged — crisp "
+        "square corners, flat, no creases, no burns, no stains, no markings of any "
+        "kind, entirely blank on their faces. Each card has one small clean punched "
+        "hole at its top centre. A single thin dark cord passes through all four "
+        "holes in sequence, linking them like a simple card catalogue string, the "
+        "cord continuing away past the last card. A small brass paperweight sits at "
+        "the far left edge of the desk. Warm amber desk-lamp light rakes in from the "
+        "upper left at a low angle, casting soft consistent shadows beneath each "
+        "card, faint dust visible in the light beam, deep charcoal background "
+        "falling away to black, shallow depth of field, photorealistic "
+        "documentary still-life, subtle film grain, 16:9 composition, calm and "
+        "orderly, the sense of four things that belong in a fixed sequence, "
+        "no people, no hands, no animals, no paw prints, no fingerprints, "
+        "no text, no lettering, no numerals, no writing, no handwriting, "
+        "no printed words anywhere in the frame, no labels, no logos, no watermark"
+    ),
 }
