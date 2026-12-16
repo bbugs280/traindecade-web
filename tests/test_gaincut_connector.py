@@ -164,6 +164,37 @@ def main():
         ]
         check(not untagged, f"untagged footer link(s): {untagged}")
 
+    # ---------------------------------------------------------------
+    # 4. The VIDEO connector — added 2026-12-15.
+    #
+    #    ⚠️ This block must run BEFORE the rmtree below: reading from a deleted
+    #    build dir reports "post did not render" for a post that did render.
+    #
+    #    Vincent asked how the video drives traffic. Measured: a Short's
+    #    description URL is NOT clickable, so the only path is Channel Links
+    #    or a link from a page. The blog is the page. Without this link the
+    #    Short and the article are two dead ends facing each other.
+    #
+    #    Same rule as the rest of the file: assert on RENDERED output.
+    # ---------------------------------------------------------------
+    video_slug = "photo-tracking-vs-manual-logging"
+    SHORT = "youtube.com/shorts/xzU5OX2Zc14"
+    for lang, posts_dir in (("en", en_posts_dir), ("zh", zh_posts_dir)):
+        index = os.path.join(posts_dir, video_slug, "index.html")
+        if not os.path.exists(index):
+            check(False, f"{lang} {video_slug} post did not render")
+            continue
+        html = open(index, encoding="utf-8").read()
+        check(SHORT in html, f"{lang} post lost the link to the GainCut Short")
+        # untagged links are unmeasurable — the file's standing rule
+        m = re.search(r'href="?([^" >]*youtube\.com/shorts/xzU5OX2Zc14[^" >]*)', html)
+        if m:
+            url = m.group(0)
+            check(
+                all(k in url for k in ("utm_source=", "utm_medium=", "utm_campaign=")),
+                f"{lang} video link is untagged: {url}",
+            )
+
     shutil.rmtree(build_dir, ignore_errors=True)
 
     # ---------------------------------------------------------------

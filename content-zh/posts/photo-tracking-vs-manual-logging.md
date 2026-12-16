@@ -64,6 +64,8 @@ cover:
 
 所以，請為你真實生活的那一面去挑工具。如果你試過又秤又打字、最後眼睜睜看著它在星期四崩潰，別怪你的紀律——去修掉那個摩擦力。一款拍照就能讀出這餐內容的記錄工具，[GainCut](https://apps.apple.com/hk/app/gaincut/id6785259813) 把「記錄我吃了什麼」變成「把手機對準我的盤子」，讓你放棄的理由，在它開始之前就先消失了。
 
+[睇 32 秒版本 →](https://www.youtube.com/shorts/xzU5OX2Zc14?utm_source=traindecade&utm_medium=referral&utm_campaign=zh-video-link)
+
 ---
 
 ## 資料來源

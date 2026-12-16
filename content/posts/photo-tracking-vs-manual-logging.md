@@ -64,6 +64,8 @@ The pattern that matters: **the best method is the one you're still using in mon
 
 So choose the tool for the life you actually live. If you've tried weighing and typing and watched it collapse by Thursday, don't blame your discipline — fix the friction. A photo-based tracker that reads the meal for you, [GainCut](https://apps.apple.com/hk/app/gaincut/id6785259813) turns "log my food" into "point the phone at my plate," so the reason you stopped is gone before it starts.
 
+[Watch the 32-second version →](https://www.youtube.com/shorts/xzU5OX2Zc14?utm_source=traindecade&utm_medium=referral&utm_campaign=en-video-link)
+
 ---
 
 ## Sources
