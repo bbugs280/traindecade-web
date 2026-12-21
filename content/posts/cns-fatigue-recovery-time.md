@@ -3,7 +3,7 @@ title: "How Long Does CNS Fatigue Actually Last? The Timeline, From the Data"
 date: 2026-10-26T07:00:00+08:00
 lastmod: 2026-10-26T07:00:00+08:00
 draft: false
-tags: ["cns fatigue", "cns fatigue recovery time", "how long does cns fatigue last", "central nervous system fatigue", "cns fatigue symptoms", "recovery", "over 40", "strength training", "central vs peripheral fatigue"]
+tags: ["cns fatigue", "cns fatigue recovery time", "how long does cns fatigue last", "central nervous system fatigue", "recovery", "over 40", "strength training"]
 description: "The gym says 48 hours. The measured answer is up to 72 — but the reason will change how you program, because the fatigue isn't where they think it is."
 cover:
   image: "cover-cns-fatigue-recovery-time.png"
@@ -114,6 +114,8 @@ The useful part. If recovery takes up to 72 hours and it's mostly muscular, then
 **Fatigue after hard training lasts up to 72 hours. Central fatigue — the nervous-system part — is mostly gone in under half an hour. Everything you're actually feeling is the muscle, and the muscle needs food, sleep, and a reason not to be loaded again yet.**
 
 The gym gave you the right rest interval and the wrong reason. Program for the reason.
+
+**The full series:** [CNS Fatigue — the four posts, in the order to read them](https://traindecade.com/posts/zh-cns-fatigue-hub/)
 
 ## Sources
 

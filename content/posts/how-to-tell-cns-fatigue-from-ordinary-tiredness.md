@@ -3,7 +3,7 @@ title: "Is It CNS Fatigue or Are You Just Tired? A Test You Can Actually Run"
 date: 2026-12-02T13:40:00+08:00
 lastmod: 2026-12-02T13:40:00+08:00
 draft: false
-tags: ["cns fatigue", "cns fatigue symptoms", "central fatigue test", "overtraining", "recovery", "over 40", "strength training", "sleep and strength", "under eating"]
+tags: ["cns fatigue", "cns fatigue symptoms", "central fatigue test", "overtraining", "over 40", "strength training", "sleep and strength", "under eating"]
 description: "Almost everything you feel after a hard session is not your nervous system. Before you deload for a week, here is how to work out which system is actually the limiter."
 cover:
   image: "cover-how-to-tell-cns-fatigue-from-ordinary-tiredness.png"
@@ -98,6 +98,8 @@ That last row is the trap. If you arrive at "it's my CNS" every time without che
 ## The one-line version
 
 **Central fatigue is real, rare, and clears within about two days. Almost everything you feel is muscle, sleep, or food — and only one of those is fixed by resting more.** Check the tissue, check the calendar, check the sleep, check the food. Then, if all four are clean, check the nervous system.
+
+**The full series:** [CNS Fatigue — the four posts, in the order to read them](https://traindecade.com/posts/zh-cns-fatigue-hub/)
 
 ## Sources
 

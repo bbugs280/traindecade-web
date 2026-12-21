@@ -3,7 +3,7 @@ title: "Does Heavy Lifting Fry Your CNS? What the Evidence Says"
 date: 2026-10-08T07:00:00+08:00
 lastmod: 2026-11-13T19:00:00+08:00
 draft: false
-tags: ["cns fatigue", "central nervous system fatigue", "does lifting fry your cns", "frying your cns", "cns is fried", "central vs peripheral fatigue", "heavy lifting recovery", "over 40", "strength training", "recovery"]
+tags: ["cns fatigue", "central nervous system fatigue", "does lifting fry your cns", "frying your cns", "cns is fried", "heavy lifting recovery", "over 40", "strength training"]
 description: "Heavy lifting doesn't fry your CNS — most post-lifting fatigue is in the muscle. What 24, 48 and 72-hour recovery actually means, and how to set your training spacing."
 cover:
   image: "cover-does-heavy-lifting-fry-your-cns.png"
@@ -103,6 +103,8 @@ That's good news, and it's actionable. You are not protecting a fragile battery.
 **And if you want the numbers behind that — how long each type of session actually takes to clear, measured at 24, 48 and 72 hours — that's the next post: [how long CNS fatigue actually lasts](/posts/cns-fatigue-recovery-time/).**
 
 Tracking HRV, resting heart rate, and sleep by hand is a chore nobody keeps up. If you'd rather have a readiness score handed to you each morning — a single green/amber/red go/no-go — [GainCut](https://apps.apple.com/hk/app/gaincut/id6785259813) collapses it into one number so you can stop guessing and start recovering on purpose.
+
+**The full series:** [CNS Fatigue — the four posts, in the order to read them](https://traindecade.com/posts/zh-cns-fatigue-hub/)
 
 ## Sources
 

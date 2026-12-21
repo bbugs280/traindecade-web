@@ -3,7 +3,7 @@ title: "CNS Fatigue: The Four Posts That Stop You Training the Wrong System"
 date: 2026-12-04T15:00:00+08:00
 lastmod: 2026-12-04T15:00:00+08:00
 draft: false
-tags: ["cns fatigue", "central nervous system fatigue", "cns fatigue symptoms", "recovery", "hrv", "over 40", "strength training", "deload"]
+tags: ["cns fatigue"]
 description: "The mechanism, the symptoms, the recovery timeline, and how to tell it apart from ordinary tiredness — four finished posts arranged into an order you can actually use."
 cover:
   image: "cover-zh-cns-fatigue-hub.png"

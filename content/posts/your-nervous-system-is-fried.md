@@ -1,10 +1,10 @@
 ---
-title: "CNS Fatigue: The Symptoms Most Lifters Blame on Their Muscles"
+title: "What Is CNS Fatigue? The Definition Most Lifters Get Wrong"
 date: 2026-09-05T07:00:00+08:00
-lastmod: 2026-10-30T17:05:00+08:00
+lastmod: 2026-12-21T10:30:00+08:00
 draft: false
-tags: ["cns fatigue", "central nervous system fatigue", "cns fatigue symptoms", "nervous system", "recovery", "hrv", "over 40", "strength training", "central vs peripheral fatigue"]
-description: "What CNS fatigue actually is, the symptoms that separate it from ordinary soreness, how long recovery really takes, and when HRV says back off."
+tags: ["cns fatigue", "central nervous system fatigue", "nervous system", "over 40", "strength training", "central vs peripheral fatigue"]
+description: "CNS fatigue is what happens when the signal, not the muscle, is the limit. The definition, the mechanism, and why it is not ordinary soreness."
 cover:
   image: "cover-nervous-system-fried.png"
   alt: "A lone barbell in dim light, at rest, nervous system recovery"
@@ -88,6 +88,8 @@ Your muscles were never the problem. The bar felt heavy because your nervous sys
 That's the decade-scale difference: not training more, but training *when you're actually recovered*. The command center runs everything. Stop frying it, and it will give you back every rep it's been withholding.
 
 Tracking your HRV, resting heart rate, and sleep by hand is a chore nobody keeps up. If you'd rather have a readiness score handed to you each morning — a single green/amber/red go/no-go — [GainCut](https://apps.apple.com/hk/app/gaincut/id6785259813) collapses it into one number so you can stop guessing and start recovering on purpose.
+
+**The full series:** [CNS Fatigue — the four posts, in the order to read them](https://traindecade.com/posts/zh-cns-fatigue-hub/)
 
 ## Sources
 
