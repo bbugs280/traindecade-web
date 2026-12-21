@@ -78,7 +78,7 @@ describe("verifyCrawler", () => {
     vi.spyOn(globalThis, "fetch")
       .mockReturnValueOnce(dohResponse([{ type: 12, data: "crawl-66-249-66-1.googlebot.com." }]))
       .mockReturnValueOnce(dohResponse([{ type: 1, data: "66.249.66.1" }]));
-    const r = await verifyCrawler({ clientIp: "66.249.66.1" }, "GoogleOther");
+    const r = await verifyCrawler({}, "GoogleOther", "66.249.66.1");
     expect(r.verified).toBe(1);
     expect(r.ptr).toBe("crawl-66-249-66-1.googlebot.com");
   });
@@ -89,7 +89,7 @@ describe("verifyCrawler", () => {
     vi.spyOn(globalThis, "fetch")
       .mockReturnValueOnce(dohResponse([{ type: 12, data: "berlin01.tor-exit.artikel10.org." }]))
       .mockReturnValueOnce(dohResponse([{ type: 1, data: "185.220.101.7" }]));
-    const r = await verifyCrawler({ clientIp: "185.220.101.7" }, "GPTBot");
+    const r = await verifyCrawler({}, "GPTBot", "185.220.101.7");
     expect(r.verified).toBe(0);
     expect(r.ptr).toBe("berlin01.tor-exit.artikel10.org");
   });
@@ -98,7 +98,7 @@ describe("verifyCrawler", () => {
     vi.spyOn(globalThis, "fetch")
       .mockReturnValueOnce(dohResponse([{ type: 12, data: "googlebot.com." }]))
       .mockReturnValueOnce(dohResponse([{ type: 1, data: "203.0.113.5" }]));
-    const r = await verifyCrawler({ clientIp: "203.0.113.5" }, "GPTBot");
+    const r = await verifyCrawler({}, "GPTBot", "203.0.113.5");
     expect(r.verified).toBe(0);
   });
 
@@ -106,7 +106,7 @@ describe("verifyCrawler", () => {
     vi.spyOn(globalThis, "fetch")
       .mockReturnValueOnce(dohResponse([]))      // no PTR
       .mockReturnValueOnce(dohResponse([]));      // (not reached)
-    const r = await verifyCrawler({ clientIp: "185.220.101.7" }, "ClaudeBot");
+    const r = await verifyCrawler({}, "ClaudeBot", "185.220.101.7");
     expect(r.verified).toBe(0);
   });
 
@@ -114,7 +114,7 @@ describe("verifyCrawler", () => {
     vi.spyOn(globalThis, "fetch")
       .mockReturnValueOnce(dohResponse([{ type: 12, data: "attacker.example." }]))
       .mockReturnValueOnce(dohResponse([{ type: 1, data: "198.51.100.1" }]));
-    const r = await verifyCrawler({ clientIp: "185.220.101.7" }, "ClaudeBot");
+    const r = await verifyCrawler({}, "ClaudeBot", "185.220.101.7");
     expect(r.verified).toBe(0);
   });
 
@@ -125,6 +125,28 @@ describe("verifyCrawler", () => {
 
   it("localhost / IPv6 are not verified (IPv4-only path)", async () => {
     expect((await verifyCrawler({ clientIp: "::1" }, "GPTBot")).verified).toBe(0);
+  });
+
+  // ⚠️ REGRESSION PIN — the bug that shipped 2026-12-21.
+  // request.cf has country/asn/tls but NO clientIp field. The first version
+  // read cf.clientIp, got undefined every time, and returned
+  // {verified: 0, ptr: null} for 11 real crawler hits before anyone noticed.
+  // The IP must come from the CF-Connecting-IP header (passed as ipOverride).
+  it("request.cf WITHOUT the header yields no IP -> verified=0", async () => {
+    // A realistic request.cf: no clientIp key at all.
+    const realCfShape = { country: "US", asn: 15169, tlsVersion: "TLSv1.3" };
+    const r = await verifyCrawler(realCfShape, "GoogleOther");
+    expect(r.verified).toBe(0);
+    expect(r.ptr).toBeNull();
+  });
+
+  it("the same cf shape WITH the header IP verifies", async () => {
+    vi.spyOn(globalThis, "fetch")
+      .mockReturnValueOnce(dohResponse([{ type: 12, data: "crawl-66-249-66-1.googlebot.com." }]))
+      .mockReturnValueOnce(dohResponse([{ type: 1, data: "66.249.66.1" }]));
+    const realCfShape = { country: "US", asn: 15169, tlsVersion: "TLSv1.3" };
+    const r = await verifyCrawler(realCfShape, "GoogleOther", "66.249.66.1");
+    expect(r.verified).toBe(1);
   });
 });
 

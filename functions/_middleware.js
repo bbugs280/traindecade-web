@@ -181,8 +181,13 @@ export function ptrMatchesBot(bot, ptr) {
  * verified=1 only when reverse DNS, forward confirmation, AND the owning
  * provider suffix all check out.
  */
-export async function verifyCrawler(cf, bot) {
-  const ip = (cf && cf.clientIp) || "";
+export async function verifyCrawler(cf, bot, ipOverride) {
+  // ⚠️ Cloudflare Pages does NOT put the client IP on request.cf.
+  // request.cf has country, asn, tls, etc. but NO clientIp field — reading
+  // cf.clientIp gives undefined, which made every verification return
+  // { verified: 0, ptr: null } silently for 11 consecutive crawler hits.
+  // The client IP is ONLY in the CF-Connecting-IP request header.
+  const ip = ipOverride || (cf && cf.clientIp) || "";
   if (!ip || !/^\d+\.\d+\.\d+\.\d+$/.test(ip)) return { verified: 0, ptr: null };
   const ptr = await reverseDns(ip);
   if (!ptr) return { verified: 0, ptr: null };
@@ -295,7 +300,12 @@ export async function onRequest(context) {
           // A forged UA resolves to no PTR (or fails forward-confirm) and is
           // stored as verified=0 — still recorded (it is evidence of an
           // attacker), but never counted as AI by the reports.
-          const { verified, ptr } = await verifyCrawler(request.cf, bot);
+          // ⚠️ The client IP is in the CF-Connecting-IP header, NOT request.cf.
+          const { verified, ptr } = await verifyCrawler(
+            request.cf,
+            bot,
+            request.headers.get("cf-connecting-ip") || ""
+          );
           // INSERT OR IGNORE + the unique index on (bot, path, ts_bucket)
           // is the whole dedupe mechanism. No application-side state.
           await env.DB.prepare(
